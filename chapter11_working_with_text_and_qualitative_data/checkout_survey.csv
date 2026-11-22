@@ -1,0 +1,431 @@
+response_id,device,answer
+1,desktop,did not see the postage cost until checkout
+2,mobile,never heard of the shop so I was nervous
+3,mobile,I changed my mind about the colour
+4,mobile,the card form kept zooming in on my phone
+5,desktop,never heard of the shop so I was nervous
+6,desktop,had to sign up just to buy one mug
+7,mobile,page froze when I pressed pay on my phone
+8,desktop,the delivery cost only appeared at the very end
+9,mobile,could not type my card number on mobile
+10,desktop,no problems at all
+11,mobile,no problems at all
+12,tablet,forced to register before paying
+13,mobile,never heard of the shop so I was nervous
+14,desktop,I did not want to create an account
+15,mobile,no problems at all
+16,desktop,did not see the postage cost until checkout
+17,mobile,never heard of the shop so I was nervous
+18,desktop,the delivery cost only appeared at the very end
+19,mobile,was not sure the payment page was secure
+20,desktop,had to sign up just to buy one mug
+21,desktop,it was easy
+22,mobile,shipping fee was a surprise
+23,mobile,it was easy
+24,desktop,no problems at all
+25,mobile,forced to register before paying
+26,desktop,"too many questions, why do I need an account"
+27,desktop,all fine
+28,mobile,it was easy
+29,mobile,the payment page was tiny on my phone
+30,mobile,Delivery charge was higher than I expected
+31,desktop,had to sign up just to buy one mug
+32,desktop,I did not want to create an account
+33,desktop,I did not want to create an account
+34,mobile,the delivery cost only appeared at the very end
+35,mobile,all fine
+36,desktop,"too many questions, why do I need an account"
+37,tablet,shipping fee was a surprise
+38,mobile,my cat walked on the keyboard
+39,mobile,forced to register before paying
+40,desktop,all fine
+41,mobile,I changed my mind about the colour
+42,mobile,forced to register before paying
+43,mobile,all fine
+44,mobile,all fine
+45,mobile,"too many questions, why do I need an account"
+46,mobile,"too many questions, why do I need an account"
+47,mobile,shipping fee was a surprise
+48,mobile,forced to register before paying
+49,mobile,forced to register before paying
+50,mobile,the card form kept zooming in on my phone
+51,desktop,I did not want to create an account
+52,mobile,did not see the postage cost until checkout
+53,mobile,my cat walked on the keyboard
+54,mobile,forced to register before paying
+55,desktop,forced to register before paying
+56,desktop,pay button was hidden under the keyboard
+57,desktop,did not see the postage cost until checkout
+58,mobile,I did not want to create an account
+59,tablet,"too many questions, why do I need an account"
+60,desktop,the delivery cost only appeared at the very end
+61,mobile,did not see the postage cost until checkout
+62,desktop,"nothing, quick and simple"
+63,desktop,was not sure the payment page was secure
+64,mobile,the delivery cost only appeared at the very end
+65,desktop,I did not want to create an account
+66,desktop,never heard of the shop so I was nervous
+67,desktop,"too many questions, why do I need an account"
+68,desktop,no problems at all
+69,mobile,did not see the postage cost until checkout
+70,desktop,was not sure the payment page was secure
+71,tablet,could not type my card number on mobile
+72,mobile,pay button was hidden under the keyboard
+73,desktop,forced to register before paying
+74,mobile,Delivery charge was higher than I expected
+75,desktop,forced to register before paying
+76,tablet,it was easy
+77,tablet,no problems at all
+78,desktop,it was easy
+79,desktop,had to sign up just to buy one mug
+80,mobile,the payment page was tiny on my phone
+81,mobile,the delivery cost only appeared at the very end
+82,mobile,page froze when I pressed pay on my phone
+83,mobile,could not type my card number on mobile
+84,mobile,the payment page was tiny on my phone
+85,desktop,did not see the postage cost until checkout
+86,desktop,it was easy
+87,desktop,I did not want to create an account
+88,mobile,the payment page was tiny on my phone
+89,tablet,could not type my card number on mobile
+90,desktop,Delivery charge was higher than I expected
+91,desktop,"nothing, quick and simple"
+92,tablet,pay button was hidden under the keyboard
+93,mobile,"nothing, quick and simple"
+94,mobile,no problems at all
+95,mobile,all fine
+96,desktop,no problems at all
+97,mobile,shipping fee was a surprise
+98,mobile,all fine
+99,mobile,shipping fee was a surprise
+100,mobile,shipping fee was a surprise
+101,mobile,had to sign up just to buy one mug
+102,desktop,no problems at all
+103,desktop,the card form kept zooming in on my phone
+104,desktop,the delivery cost only appeared at the very end
+105,mobile,the delivery cost only appeared at the very end
+106,desktop,no problems at all
+107,mobile,forced to register before paying
+108,mobile,could not type my card number on mobile
+109,desktop,"too many questions, why do I need an account"
+110,mobile,my cat walked on the keyboard
+111,mobile,I changed my mind about the colour
+112,mobile,could not type my card number on mobile
+113,mobile,I changed my mind about the colour
+114,desktop,the delivery cost only appeared at the very end
+115,mobile,never heard of the shop so I was nervous
+116,mobile,I did not want to create an account
+117,tablet,shipping fee was a surprise
+118,mobile,the payment page was tiny on my phone
+119,mobile,forced to register before paying
+120,desktop,did not see the postage cost until checkout
+121,mobile,shipping fee was a surprise
+122,mobile,shipping fee was a surprise
+123,desktop,all fine
+124,desktop,shipping fee was a surprise
+125,mobile,had to sign up just to buy one mug
+126,desktop,it was easy
+127,mobile,page froze when I pressed pay on my phone
+128,mobile,all fine
+129,tablet,was not sure the payment page was secure
+130,desktop,shipping fee was a surprise
+131,desktop,"too many questions, why do I need an account"
+132,mobile,had to sign up just to buy one mug
+133,mobile,the card form kept zooming in on my phone
+134,mobile,"nothing, quick and simple"
+135,desktop,the delivery cost only appeared at the very end
+136,desktop,"nothing, quick and simple"
+137,mobile,could not type my card number on mobile
+138,tablet,wanted to compare prices first
+139,mobile,pay button was hidden under the keyboard
+140,mobile,my cat walked on the keyboard
+141,mobile,pay button was hidden under the keyboard
+142,mobile,the card form kept zooming in on my phone
+143,mobile,could not type my card number on mobile
+144,mobile,did not see the postage cost until checkout
+145,mobile,"nothing, quick and simple"
+146,mobile,all fine
+147,desktop,no problems at all
+148,mobile,could not type my card number on mobile
+149,mobile,Delivery charge was higher than I expected
+150,mobile,did not see the postage cost until checkout
+151,desktop,Delivery charge was higher than I expected
+152,mobile,all fine
+153,mobile,all fine
+154,tablet,I did not want to create an account
+155,desktop,forced to register before paying
+156,mobile,forced to register before paying
+157,mobile,I did not want to create an account
+158,desktop,I did not want to create an account
+159,desktop,the delivery cost only appeared at the very end
+160,desktop,Delivery charge was higher than I expected
+161,mobile,could not type my card number on mobile
+162,tablet,the card form kept zooming in on my phone
+163,mobile,Delivery charge was higher than I expected
+164,desktop,the delivery cost only appeared at the very end
+165,mobile,"nothing, quick and simple"
+166,mobile,the card form kept zooming in on my phone
+167,mobile,"nothing, quick and simple"
+168,desktop,"nothing, quick and simple"
+169,mobile,pay button was hidden under the keyboard
+170,tablet,the card form kept zooming in on my phone
+171,desktop,did not see the postage cost until checkout
+172,mobile,had to sign up just to buy one mug
+173,desktop,forced to register before paying
+174,mobile,the card form kept zooming in on my phone
+175,mobile,shipping fee was a surprise
+176,mobile,did not see the postage cost until checkout
+177,mobile,no problems at all
+178,mobile,had to sign up just to buy one mug
+179,mobile,it was easy
+180,tablet,shipping fee was a surprise
+181,mobile,the payment page was tiny on my phone
+182,mobile,the payment page was tiny on my phone
+183,desktop,"nothing, quick and simple"
+184,mobile,could not type my card number on mobile
+185,desktop,"nothing, quick and simple"
+186,mobile,the delivery cost only appeared at the very end
+187,desktop,I did not want to create an account
+188,mobile,it was easy
+189,mobile,my cat walked on the keyboard
+190,desktop,all fine
+191,desktop,never heard of the shop so I was nervous
+192,desktop,no problems at all
+193,mobile,all fine
+194,tablet,the payment page was tiny on my phone
+195,mobile,never heard of the shop so I was nervous
+196,mobile,page froze when I pressed pay on my phone
+197,mobile,wanted to compare prices first
+198,desktop,never heard of the shop so I was nervous
+199,desktop,it was easy
+200,tablet,was not sure the payment page was secure
+201,desktop,"nothing, quick and simple"
+202,mobile,"too many questions, why do I need an account"
+203,mobile,did not see the postage cost until checkout
+204,mobile,page froze when I pressed pay on my phone
+205,mobile,the payment page was tiny on my phone
+206,mobile,did not see the postage cost until checkout
+207,mobile,all fine
+208,mobile,pay button was hidden under the keyboard
+209,mobile,the payment page was tiny on my phone
+210,desktop,did not see the postage cost until checkout
+211,mobile,could not type my card number on mobile
+212,mobile,the delivery cost only appeared at the very end
+213,desktop,I did not want to create an account
+214,desktop,the delivery cost only appeared at the very end
+215,desktop,had to sign up just to buy one mug
+216,mobile,the card form kept zooming in on my phone
+217,desktop,I did not want to create an account
+218,tablet,no problems at all
+219,desktop,no problems at all
+220,mobile,Delivery charge was higher than I expected
+221,desktop,my cat walked on the keyboard
+222,mobile,did not see the postage cost until checkout
+223,mobile,pay button was hidden under the keyboard
+224,desktop,forced to register before paying
+225,mobile,was not sure the payment page was secure
+226,mobile,the delivery cost only appeared at the very end
+227,mobile,I did not want to create an account
+228,mobile,could not type my card number on mobile
+229,tablet,Delivery charge was higher than I expected
+230,mobile,all fine
+231,mobile,no problems at all
+232,mobile,forced to register before paying
+233,mobile,I changed my mind about the colour
+234,desktop,I did not want to create an account
+235,mobile,was not sure the payment page was secure
+236,mobile,all fine
+237,mobile,pay button was hidden under the keyboard
+238,desktop,Delivery charge was higher than I expected
+239,mobile,I did not want to create an account
+240,desktop,I did not want to create an account
+241,mobile,it was easy
+242,mobile,page froze when I pressed pay on my phone
+243,desktop,I did not want to create an account
+244,desktop,the delivery cost only appeared at the very end
+245,mobile,Delivery charge was higher than I expected
+246,desktop,was not sure the payment page was secure
+247,mobile,page froze when I pressed pay on my phone
+248,mobile,page froze when I pressed pay on my phone
+249,mobile,shipping fee was a surprise
+250,mobile,"nothing, quick and simple"
+251,desktop,all fine
+252,desktop,I did not want to create an account
+253,mobile,the delivery cost only appeared at the very end
+254,desktop,it was easy
+255,mobile,was not sure the payment page was secure
+256,mobile,did not see the postage cost until checkout
+257,desktop,all fine
+258,mobile,pay button was hidden under the keyboard
+259,mobile,was not sure the payment page was secure
+260,desktop,it was easy
+261,desktop,had to sign up just to buy one mug
+262,desktop,was not sure the payment page was secure
+263,desktop,"nothing, quick and simple"
+264,desktop,was not sure the payment page was secure
+265,mobile,I did not want to create an account
+266,mobile,did not see the postage cost until checkout
+267,mobile,I did not want to create an account
+268,mobile,never heard of the shop so I was nervous
+269,tablet,the payment page was tiny on my phone
+270,desktop,the delivery cost only appeared at the very end
+271,desktop,shipping fee was a surprise
+272,mobile,shipping fee was a surprise
+273,tablet,never heard of the shop so I was nervous
+274,desktop,shipping fee was a surprise
+275,tablet,was not sure the payment page was secure
+276,desktop,page froze when I pressed pay on my phone
+277,mobile,all fine
+278,desktop,the delivery cost only appeared at the very end
+279,mobile,could not type my card number on mobile
+280,mobile,the card form kept zooming in on my phone
+281,mobile,never heard of the shop so I was nervous
+282,desktop,forced to register before paying
+283,mobile,no problems at all
+284,mobile,it was easy
+285,tablet,could not type my card number on mobile
+286,tablet,the card form kept zooming in on my phone
+287,mobile,all fine
+288,desktop,all fine
+289,mobile,I did not want to create an account
+290,mobile,no problems at all
+291,desktop,I changed my mind about the colour
+292,mobile,the payment page was tiny on my phone
+293,desktop,never heard of the shop so I was nervous
+294,mobile,the delivery cost only appeared at the very end
+295,mobile,had to sign up just to buy one mug
+296,mobile,Delivery charge was higher than I expected
+297,desktop,was not sure the payment page was secure
+298,mobile,it was easy
+299,mobile,page froze when I pressed pay on my phone
+300,tablet,could not type my card number on mobile
+301,mobile,pay button was hidden under the keyboard
+302,desktop,Delivery charge was higher than I expected
+303,tablet,had to sign up just to buy one mug
+304,desktop,had to sign up just to buy one mug
+305,mobile,shipping fee was a surprise
+306,desktop,had to sign up just to buy one mug
+307,desktop,had to sign up just to buy one mug
+308,tablet,Delivery charge was higher than I expected
+309,mobile,it was easy
+310,mobile,forced to register before paying
+311,mobile,the payment page was tiny on my phone
+312,mobile,I changed my mind about the colour
+313,desktop,forced to register before paying
+314,tablet,the card form kept zooming in on my phone
+315,mobile,page froze when I pressed pay on my phone
+316,mobile,pay button was hidden under the keyboard
+317,mobile,could not type my card number on mobile
+318,mobile,shipping fee was a surprise
+319,desktop,all fine
+320,mobile,"nothing, quick and simple"
+321,desktop,no problems at all
+322,mobile,wanted to compare prices first
+323,mobile,the payment page was tiny on my phone
+324,mobile,page froze when I pressed pay on my phone
+325,mobile,it was easy
+326,mobile,pay button was hidden under the keyboard
+327,mobile,could not type my card number on mobile
+328,mobile,it was easy
+329,mobile,did not see the postage cost until checkout
+330,desktop,forced to register before paying
+331,mobile,the delivery cost only appeared at the very end
+332,desktop,wanted to compare prices first
+333,mobile,did not see the postage cost until checkout
+334,tablet,no problems at all
+335,desktop,I did not want to create an account
+336,mobile,could not type my card number on mobile
+337,mobile,page froze when I pressed pay on my phone
+338,mobile,did not see the postage cost until checkout
+339,mobile,Delivery charge was higher than I expected
+340,desktop,I did not want to create an account
+341,desktop,"nothing, quick and simple"
+342,desktop,was not sure the payment page was secure
+343,mobile,pay button was hidden under the keyboard
+344,desktop,the payment page was tiny on my phone
+345,mobile,could not type my card number on mobile
+346,mobile,shipping fee was a surprise
+347,mobile,pay button was hidden under the keyboard
+348,mobile,never heard of the shop so I was nervous
+349,desktop,"nothing, quick and simple"
+350,mobile,could not type my card number on mobile
+351,mobile,pay button was hidden under the keyboard
+352,mobile,the delivery cost only appeared at the very end
+353,desktop,shipping fee was a surprise
+354,mobile,the payment page was tiny on my phone
+355,desktop,pay button was hidden under the keyboard
+356,mobile,it was easy
+357,mobile,it was easy
+358,mobile,wanted to compare prices first
+359,desktop,never heard of the shop so I was nervous
+360,tablet,the card form kept zooming in on my phone
+361,mobile,the delivery cost only appeared at the very end
+362,desktop,"too many questions, why do I need an account"
+363,mobile,shipping fee was a surprise
+364,mobile,pay button was hidden under the keyboard
+365,tablet,pay button was hidden under the keyboard
+366,desktop,the delivery cost only appeared at the very end
+367,mobile,wanted to compare prices first
+368,mobile,had to sign up just to buy one mug
+369,mobile,I did not want to create an account
+370,desktop,never heard of the shop so I was nervous
+371,mobile,Delivery charge was higher than I expected
+372,mobile,could not type my card number on mobile
+373,mobile,Delivery charge was higher than I expected
+374,mobile,had to sign up just to buy one mug
+375,desktop,Delivery charge was higher than I expected
+376,mobile,could not type my card number on mobile
+377,desktop,was not sure the payment page was secure
+378,mobile,"too many questions, why do I need an account"
+379,desktop,forced to register before paying
+380,mobile,it was easy
+381,desktop,was not sure the payment page was secure
+382,desktop,wanted to compare prices first
+383,mobile,shipping fee was a surprise
+384,mobile,the delivery cost only appeared at the very end
+385,mobile,"nothing, quick and simple"
+386,mobile,forced to register before paying
+387,tablet,had to sign up just to buy one mug
+388,mobile,my cat walked on the keyboard
+389,mobile,forced to register before paying
+390,mobile,page froze when I pressed pay on my phone
+391,mobile,"nothing, quick and simple"
+392,tablet,the delivery cost only appeared at the very end
+393,mobile,could not type my card number on mobile
+394,mobile,page froze when I pressed pay on my phone
+395,desktop,I did not want to create an account
+396,desktop,it was easy
+397,mobile,"too many questions, why do I need an account"
+398,mobile,did not see the postage cost until checkout
+399,desktop,"nothing, quick and simple"
+400,desktop,did not see the postage cost until checkout
+401,desktop,I did not want to create an account
+402,desktop,no problems at all
+403,mobile,was not sure the payment page was secure
+404,mobile,did not see the postage cost until checkout
+405,mobile,was not sure the payment page was secure
+406,mobile,it was easy
+407,mobile,"nothing, quick and simple"
+408,mobile,no problems at all
+409,desktop,"nothing, quick and simple"
+410,desktop,it was easy
+411,desktop,all fine
+412,desktop,it was easy
+413,mobile,page froze when I pressed pay on my phone
+414,mobile,had to sign up just to buy one mug
+415,mobile,forced to register before paying
+416,mobile,"too many questions, why do I need an account"
+417,mobile,"nothing, quick and simple"
+418,desktop,no problems at all
+419,mobile,the card form kept zooming in on my phone
+420,tablet,did not see the postage cost until checkout
+421,mobile,it was easy
+422,mobile,I did not want to create an account
+423,mobile,was not sure the payment page was secure
+424,desktop,all fine
+425,desktop,had to sign up just to buy one mug
+426,mobile,Delivery charge was higher than I expected
+427,desktop,"nothing, quick and simple"
+428,desktop,"nothing, quick and simple"
+429,mobile,Delivery charge was higher than I expected
+430,mobile,all fine

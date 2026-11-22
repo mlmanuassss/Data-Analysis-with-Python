@@ -1,0 +1,11 @@
+# Chapter 1: Thinking Like an Analyst
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MLManuals/Data-Analysis-with-Python/blob/main/chapter01_thinking_like_an_analyst/notebook.ipynb)
+
+This folder has everything for Chapter 1 of *Data Analysis with Python*:
+
+- `notebook.ipynb` -- the chapter's code as a runnable notebook. Click the badge above to open it in Google Colab, or run it locally with Jupyter.
+- `script.py` -- the same code as a plain Python script, in order, no notebook needed.
+- the data files this chapter uses are right here: customers.csv, orders.csv, products.csv, visits.csv
+
+Run the cells top to bottom -- the data files are already in this folder, right next to the notebook.

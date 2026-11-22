@@ -1,0 +1,43 @@
+product_id,name,category,price,launch_date
+P001,Glass Kettle,Kitchen,39.99,2021-11-21
+P002,Bamboo Cutting Board,Kitchen,24.99,2023-06-30
+P003,Chef Knife,Kitchen,54.99,2023-11-10
+P004,Cast Iron Pan,Kitchen,44.99,2022-05-25
+P005,Spice Rack,Kitchen,29.99,2023-01-19
+P006,Pour Over Coffee Set,Kitchen,34.99,2022-10-22
+P007,Stoneware Mixing Bowls,Kitchen,32.99,2023-09-24
+P008,Salad Spinner,Kitchen,19.99,2023-01-14
+P009,Wooden Spoon Set,Kitchen,14.99,2022-05-22
+P010,Enamel Dutch Oven,Kitchen,79.99,2023-01-28
+P011,Ceramic Mug,Dining,12.99,2021-12-09
+P012,Linen Napkins Set,Dining,22.99,2022-01-14
+P013,Dinner Plate Set,Dining,49.99,2022-03-30
+P014,Glass Tumblers,Dining,26.99,2021-10-06
+P015,Serving Platter,Dining,34.99,2022-03-15
+P016,Cutlery Set,Dining,59.99,2023-07-01
+P017,Teapot,Dining,36.99,2021-11-16
+P018,Cotton Tablecloth,Dining,39.99,2022-05-14
+P019,Table Lamp,Lighting,64.99,2023-09-08
+P020,Floor Lamp,Lighting,119.99,2023-03-18
+P021,String Lights,Lighting,21.99,2023-07-11
+P022,Pendant Shade,Lighting,74.99,2021-08-13
+P023,Reading Light,Lighting,44.99,2022-03-09
+P024,Candle Lantern,Lighting,27.99,2021-09-23
+P025,Cotton Duvet Cover,Bedding,69.99,2023-04-01
+P026,Linen Pillowcases,Bedding,29.99,2022-05-28
+P027,Wool Throw,Bedding,84.99,2022-06-25
+P028,Feather Pillow,Bedding,39.99,2022-02-16
+P029,Fitted Sheet,Bedding,34.99,2023-08-22
+P030,Weighted Blanket,Bedding,99.99,2022-09-10
+P031,Ceramic Vase,Decor,29.99,2022-05-21
+P032,Wall Mirror,Decor,89.99,2021-12-14
+P033,Picture Frame Set,Decor,34.99,2022-05-11
+P034,Woven Basket,Decor,24.99,2022-11-07
+P035,Scented Candle,Decor,18.99,2022-10-28
+P036,Indoor Plant Pot,Decor,22.99,2023-02-11
+P037,Wall Clock,Decor,42.99,2023-07-19
+P038,Glass Food Jars,Storage,27.99,2023-04-05
+P039,Shoe Rack,Storage,49.99,2023-07-28
+P040,Under Bed Box,Storage,24.99,2023-05-20
+P041,Bathroom Shelf,Storage,39.99,2021-11-20
+P042,Laundry Hamper,Storage,34.99,2022-09-01
