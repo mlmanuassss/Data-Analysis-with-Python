@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+harbor.db
+*.xlsx
+!template*.xlsx
+revenue.html
+revenue_by_month.png
+report_*.xlsx
+weekly_report.xlsx
+_exec_check.py
