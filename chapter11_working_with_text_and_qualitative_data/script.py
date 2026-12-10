@@ -1,16 +1,19 @@
-"""Chapter 11: Working with Text and Qualitative Data -- code from the book, run top to bottom."""
+"""Chapter 11: Working with Text and Qualitative Data -- the code from the book, run top to bottom."""
 
 
 # Numbers Tell You What, Words Tell You Why
+
 import pandas as pd
 
 reviews = pd.read_csv("reviews.csv")
 reviews["rating"].value_counts().sort_index()
 
-reviews[reviews["rating"] == 1]["review"].head(4).tolist()
+for text in reviews[reviews["rating"] == 1]["review"].head(4):
+    print(text)
 
 
 # Cleaning Text for Analysis
+
 reviews.loc[[1, 2], "review"].tolist()
 
 clean = reviews["review"].str.lower()
@@ -20,8 +23,9 @@ reviews.loc[[1, 2], "clean"].tolist()
 
 
 # Counting Words and Phrases
+
 words = reviews["clean"].str.split().explode()
-print(len(words), words.nunique())
+print(len(words), words.nunique())  # 14882 98
 
 stop = ["it", "and", "the", "was", "a", "to", "for", "with", "of", "at",
         "all", "is", "after", "what", "as", "than", "from", "very",
@@ -39,6 +43,7 @@ unhappy["clean"].apply(bigrams).explode().value_counts().head(3)
 
 
 # A Simple Measure of Sentiment
+
 positive = ["love", "perfect", "great", "happy", "good", "lovely",
             "beautiful", "excellent", "nice", "quick", "fast",
             "worth", "solid", "friendly", "early"]
@@ -55,10 +60,12 @@ reviews["sentiment"] = reviews["clean"].apply(sentiment)
 reviews.groupby("rating")["sentiment"].mean().round(2)
 
 odd = reviews[(reviews["rating"] >= 4) & (reviews["sentiment"] <= 0)]
-odd["review"].head(2).tolist()
+for text in odd["review"].head(2):
+    print(text)
 
 
-# Coding Open Ended Responses into Themes
+# Coding Open-Ended Responses into Themes
+
 codebook = {
     "delivery cost": ["delivery cost", "shipping", "delivery charge", "postage"],
     "account": ["account", "register", "sign up"],
@@ -85,6 +92,7 @@ shares = pd.crosstab(survey["device"], survey["theme"], normalize="index")
 
 
 # Bringing Words and Numbers Together
+
 deliveries = pd.read_csv("deliveries.csv")
 both = reviews.merge(deliveries, on="order_id")
 both.groupby("on_time")["rating"].mean().round(2)
@@ -96,4 +104,26 @@ both.groupby("on_time")["delivery_complaint"].mean().round(3)
 
 # Practice and Review
 
-# What Comes Next
+happy = reviews[reviews["rating"] == 5]
+happy_words = happy["clean"].str.split().explode()
+happy_words[~happy_words.isin(stop)].value_counts().head(8)
+
+codebook["payment on phone"] = ["phone", "mobile", "under the keyboard"]
+survey["theme"] = survey["answer"].apply(code_answer)
+survey[survey["theme"] == "uncoded"]["answer"].value_counts()
+
+def sentiment2(text):
+    text = text.replace("not great", "notgreat").replace("not bad", "notbad")
+    w = text.split()
+    good = sum(x in positive + ["notbad"] for x in w)
+    bad = sum(x in negative + ["notgreat"] for x in w)
+    return good - bad
+
+reviews["sentiment2"] = reviews["clean"].apply(sentiment2)
+reviews.groupby("rating")["sentiment2"].mean().round(2)
+
+both["sentiment"] = both["clean"].apply(sentiment)
+both.groupby("courier")["sentiment"].mean().round(2)
+
+by_area = both.groupby(["area", "courier"])["sentiment"]
+by_area.mean().round(2).unstack()

@@ -1,9 +1,8 @@
-"""Chapter 3: Combining and Reshaping Data -- code from the book, run top to bottom."""
+"""Chapter 3: Combining and Reshaping Data -- the code from the book, run top to bottom."""
 
-
-# Why Answers Live in More Than One Table
 
 # Joining Tables with merge
+
 import pandas as pd
 
 orders = pd.read_csv("orders_clean.csv")
@@ -13,16 +12,17 @@ customers = pd.read_csv("customers.csv")
 with_products = orders.merge(products, on="product_id")
 with_products[["order_id", "product_id", "name", "category", "amount"]].head(3)
 
-len(orders), len(with_products)
+print(len(orders), len(with_products))  # 13836 13836
 
 completed = with_products[with_products["status"] == "completed"]
 completed.groupby("category")["amount"].sum().sort_values(ascending=False)
 
 with_customers = orders.merge(customers, on="customer_id")
-len(orders), len(with_customers)
+print(len(orders), len(with_customers))  # 13836 13832
 
 
 # Choosing the Right Kind of Join
+
 left = orders.merge(customers, on="customer_id", how="left", indicator=True)
 left["_merge"].value_counts()
 
@@ -38,21 +38,22 @@ by_country = done.groupby("country").agg(
 by_country.sort_values("revenue", ascending=False).head(5)
 
 messy = pd.concat([products, products[products["product_id"] == "P001"]])
-len(orders.merge(messy, on="product_id"))
+print(len(orders.merge(messy, on="product_id")))  # 14898
 
 try:
     orders.merge(messy, on="product_id", validate="many_to_one")
-except Exception as e:
-    print(f"{type(e).__name__}: {e}")
+except Exception as error:  # this cell fails on purpose
+    print(type(error).__name__ + ":", error)
 
 
 # Stacking Tables with concat
+
 orders_2024 = orders[orders["order_date"].str.startswith("2024")]
 orders_2025 = orders[orders["order_date"].str.startswith("2025")]
-len(orders_2024), len(orders_2025)
+print(len(orders_2024), len(orders_2025))  # 6595 7241
 
 both_years = pd.concat([orders_2024, orders_2025], ignore_index=True)
-len(both_years)
+print(len(both_years))  # 13836
 
 new_export = pd.DataFrame({
     "order_id": [113837, 113838], "customer_id": [1200, 3105],
@@ -65,6 +66,7 @@ combined[["order_id", "amount", "coupon"]].tail(3)
 
 
 # Pivot Tables
+
 completed = completed.assign(year=completed["order_date"].str[:4])
 
 by_year = completed.pivot_table(index="category", columns="year",
@@ -76,12 +78,14 @@ growth.round(1).sort_values(ascending=False)
 
 
 # Melt: From Wide to Long
+
 wide = by_year.reset_index()
 long = wide.melt(id_vars="category", var_name="year", value_name="revenue")
 long.head(4)
 
 
 # Crosstabs for Quick Counts
+
 shares = pd.crosstab(with_products["category"], with_products["status"],
                      normalize="index")
 (shares * 100).round(1)
@@ -93,7 +97,18 @@ rates = pd.crosstab(visits["device"], visits["purchased"], normalize="index")
 
 
 # Practice and Review
+
 pd.crosstab(customers["country"], customers["channel"])
 
+visits_c = visits.merge(customers, on="customer_id", how="left")
+print(len(visits_c))  # 69360
+print(visits_c["country"].isna().sum())  # 35270
+print(visits["customer_id"].isna().sum())  # 34588
 
-# What Comes Next
+counts = completed.pivot_table(index="category", columns="year",
+                               values="order_id", aggfunc="count")
+counts
+
+by_channel = pd.crosstab(customers["country"], customers["channel"],
+                         normalize="index")
+(by_channel * 100).round(1)

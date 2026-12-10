@@ -1,14 +1,14 @@
-"""Chapter 14: Reports, Excel and Dashboards -- code from the book, run top to bottom."""
+"""Chapter 14: Reports, Excel and Dashboards -- the code from the book, run top to bottom."""
 
-
-# Who Reads Your Work
 
 # Writing Results to Excel
+
 import pandas as pd
 
 orders = pd.read_csv("orders_clean.csv")
 products = pd.read_csv("products.csv")
-sales = orders[orders["status"] == "completed"].merge(products, on="product_id")
+completed = orders[orders["status"] == "completed"]
+sales = completed.merge(products, on="product_id")
 sales["order_date"] = pd.to_datetime(sales["order_date"])
 
 def weekly_report(start):
@@ -35,10 +35,14 @@ with pd.ExcelWriter("weekly_report.xlsx") as writer:
     categories.to_excel(writer, sheet_name="Categories")
     days.to_excel(writer, sheet_name="Days")
 
-pd.ExcelFile("weekly_report.xlsx").sheet_names
+sheets = pd.ExcelFile("weekly_report.xlsx").sheet_names
+print(sheets)  # ['Summary', 'Categories', 'Days']
+
+pd.read_excel("weekly_report.xlsx", sheet_name="Categories")
 
 
 # Formatting an Automated Excel Report
+
 from openpyxl import load_workbook
 from openpyxl.styles import Font, PatternFill
 
@@ -68,31 +72,39 @@ for start in pd.date_range("2025-12-01", periods=4, freq="7D"):
 
 
 # Building a Dashboard with Streamlit
-import pandas as pd
-import streamlit as st
 
-st.title("Harbour and Home sales")
-orders = pd.read_csv("orders_clean.csv")
-products = pd.read_csv("products.csv")
-sales = orders[orders["status"] == "completed"].merge(products, on="product_id")
-sales["month"] = sales["order_date"].str[:7]
+# In the notebook this cell writes dashboard.py with %%writefile.
+open("dashboard.py", "w").write('import pandas as pd\nimport streamlit as st\n\nst.title("Harbour and Home sales")\norders = pd.read_csv("orders_clean.csv")\nproducts = pd.read_csv("products.csv")\ncompleted = orders[orders["status"] == "completed"]\nsales = completed.merge(products, on="product_id")\nsales["month"] = sales["order_date"].str[:7]\n\nchoices = ["All"] + sorted(sales["category"].unique())\ncategory = st.selectbox("Category", choices)\nif category != "All":\n    sales = sales[sales["category"] == category]\n\nleft, middle, right = st.columns(3)\nleft.metric("Revenue", f"${sales[\'amount\'].sum():,.0f}")\nmiddle.metric("Orders", f"{len(sales):,}")\nright.metric("Average order", f"${sales[\'amount\'].mean():.2f}")\nst.line_chart(sales.groupby("month")["amount"].sum())')
 
-choices = ["All"] + sorted(sales["category"].unique())
-category = st.selectbox("Category", choices)
-if category != "All":
-    sales = sales[sales["category"] == category]
-
-left, middle, right = st.columns(3)
-left.metric("Revenue", f"${sales['amount'].sum():,.0f}")
-middle.metric("Orders", f"{len(sales):,}")
-right.metric("Average order", f"${sales['amount'].mean():.2f}")
-st.line_chart(sales.groupby("month")["amount"].sum())
-
-
-# From Streamlit to Power BI and Tableau
-
-# Writing a One Page Summary
 
 # Practice and Review
 
-# What Comes Next
+def monthly_report(month):
+    period = sales["order_date"].dt.to_period("M")
+    part = sales[period == month]
+    summary = pd.Series({"Orders": len(part),
+                         "Revenue": round(part["amount"].sum(), 2),
+                         "Average order": round(part["amount"].mean(), 2),
+                         "Customers": part["customer_id"].nunique()},
+                        dtype=object)
+    categories = part.groupby("category").agg(
+        orders=("order_id", "count"), revenue=("amount", "sum"))
+    categories = categories.sort_values("revenue", ascending=False)
+    days = part.groupby(part["order_date"].dt.date).agg(
+        orders=("order_id", "count"), revenue=("amount", "sum"))
+    return summary, categories, days
+
+summary, categories, days = monthly_report("2025-11")
+summary
+
+summary, categories, days = weekly_report("2025-12-15")
+best = days["revenue"].idxmax()
+row = days.index.get_loc(best) + 2
+book = load_workbook("weekly_report.xlsx")
+for cell in book["Days"][row]:
+    cell.font = Font(bold=True)
+book.save("weekly_report.xlsx")
+print(best, row)  # 2025-12-16 3
+
+# In the notebook this cell writes dashboard.py with %%writefile.
+open("dashboard.py", "w").write('import pandas as pd\nimport streamlit as st\n\nst.title("Harbour and Home sales")\norders = pd.read_csv("orders_clean.csv")\nproducts = pd.read_csv("products.csv")\nstatuses = ["completed", "cancelled", "refunded"]\nstatus = st.selectbox("Status", statuses)\nchosen = orders[orders["status"] == status]\nsales = chosen.merge(products, on="product_id")\nsales["month"] = sales["order_date"].str[:7]\n\nchoices = ["All"] + sorted(sales["category"].unique())\ncategory = st.selectbox("Category", choices)\nif category != "All":\n    sales = sales[sales["category"] == category]\n\nleft, middle, right = st.columns(3)\nleft.metric("Revenue", f"${sales[\'amount\'].sum():,.0f}")\nmiddle.metric("Orders", f"{len(sales):,}")\nright.metric("Average order", f"${sales[\'amount\'].mean():.2f}")\nst.line_chart(sales.groupby("month")["amount"].sum())')

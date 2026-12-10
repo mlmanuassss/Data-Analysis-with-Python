@@ -1,9 +1,8 @@
-"""Chapter 5: SQL Basics -- code from the book, run top to bottom."""
+"""Chapter 5: SQL Basics -- the code from the book, run top to bottom."""
 
-
-# What SQL Is and Why Analysts Use It
 
 # Running SQL from a Notebook
+
 import sqlite3
 import pandas as pd
 
@@ -25,6 +24,7 @@ LIMIT 3
 
 
 # Choosing Columns with SELECT
+
 run("""
 SELECT order_id, amount, order_date
 FROM orders
@@ -38,6 +38,7 @@ FROM products
 
 
 # Filtering Rows with WHERE
+
 run("""
 SELECT order_id, product_id, amount, order_date
 FROM orders
@@ -76,6 +77,7 @@ WHERE country IS NULL
 
 
 # Sorting and Limiting Results
+
 run("""
 SELECT order_id, quantity, amount
 FROM orders
@@ -95,6 +97,7 @@ LIMIT 3
 
 
 # Calculated Columns and Simple Totals
+
 run("""
 SELECT order_id, quantity, amount, amount / quantity AS unit_price
 FROM orders
@@ -128,4 +131,35 @@ WHERE status = 'completed' AND order_date LIKE '2025%'
 
 # Practice and Review
 
-# What Comes Next
+run("""
+SELECT name, price
+FROM products
+WHERE category = 'Kitchen'
+ORDER BY price DESC
+""")
+
+run("""
+SELECT COUNT(*) AS customers
+FROM customers
+WHERE country IN ('France', 'Germany', 'Netherlands')
+""")
+
+run("""
+SELECT COUNT(*) AS products
+FROM products
+WHERE price BETWEEN 20 AND 30
+""")
+
+run("""
+SELECT COUNT(*) AS visits
+FROM visits
+WHERE customer_id IS NULL
+""")
+
+run("""
+SELECT order_id, quantity, amount, order_date
+FROM orders
+WHERE order_date LIKE '2024%'
+ORDER BY amount DESC
+LIMIT 3
+""")

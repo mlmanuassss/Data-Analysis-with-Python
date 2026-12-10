@@ -1,9 +1,8 @@
-"""Chapter 12: Funnels, Cohorts and Segments -- code from the book, run top to bottom."""
+"""Chapter 12: Funnels, Cohorts and Segments -- the code from the book, run top to bottom."""
 
-
-# Funnels: Where Customers Drop Away
 
 # Building a Funnel from Website Visits
+
 import pandas as pd
 
 visits = pd.read_csv("visits.csv")
@@ -11,7 +10,8 @@ steps = ["home", "product", "cart", "checkout", "purchase"]
 position = {step: i for i, step in enumerate(steps)}
 visits["reached"] = visits["furthest_step"].map(position)
 
-funnel = pd.Series({s: (visits["reached"] >= i).sum() for i, s in enumerate(steps)})
+funnel = pd.Series({s: (visits["reached"] >= i).sum()
+                    for i, s in enumerate(steps)})
 
 funnel
 
@@ -21,13 +21,15 @@ table = pd.DataFrame({"visits": funnel,
 table
 
 def step_rates(group):
-    counts = pd.Series({s: (group["reached"] >= i).sum() for i, s in enumerate(steps)})
+    counts = pd.Series({s: (group["reached"] >= i).sum()
+                        for i, s in enumerate(steps)})
     return (counts / counts.shift() * 100).round(1)
 
 visits.groupby("device").apply(step_rates).drop(columns="home")
 
 
 # Cohorts: Do Customers Come Back
+
 orders = pd.read_csv("orders_clean.csv")
 completed = orders[orders["status"] == "completed"].copy()
 completed["quarter"] = pd.to_datetime(completed["order_date"]).dt.to_period("Q")
@@ -39,6 +41,7 @@ completed["quarters_later"] = gap.apply(lambda x: x.n)
 
 
 # Reading a Retention Table
+
 active = completed.groupby(["cohort", "quarters_later"])["customer_id"].nunique()
 active = active.unstack()
 retention = active.div(active[0], axis=0) * 100
@@ -46,6 +49,7 @@ retention.round(1)
 
 
 # Segments: Not All Customers Are Alike
+
 per_customer = completed.groupby("customer_id").agg(
     orders=("order_id", "count"), spend=("amount", "sum"))
 bands = [0, 1, 4, 1000]
@@ -59,6 +63,7 @@ summary
 
 
 # RFM Segmentation
+
 completed["order_date"] = pd.to_datetime(completed["order_date"])
 today = pd.Timestamp("2026-01-01")
 rfm = completed.groupby("customer_id").agg(
@@ -90,4 +95,30 @@ rfm.groupby("segment").agg(
 
 # Practice and Review
 
-# What Comes Next
+visits["month"] = pd.to_datetime(visits["visit_date"]).dt.to_period("M")
+bought = visits["reached"] == 4
+monthly = (bought.groupby(visits["month"]).mean() * 100).round(1)
+monthly.plot(marker="o", title="Visits that end in a purchase (%)")
+
+print(monthly["2024-12"], monthly["2025-12"])  # 8.8 8.7
+print(monthly.idxmax(), monthly.max())  # 2024-09 10.1
+print(monthly.idxmin(), monthly.min())  # 2025-01 7.6
+
+completed["month"] = completed["order_date"].dt.to_period("M")
+by_customer = completed.groupby("customer_id")["month"]
+completed["first_month"] = by_customer.transform("min")
+gap = completed["month"] - completed["first_month"]
+completed["months_later"] = gap.apply(lambda x: x.n)
+groups = completed.groupby(["first_month", "months_later"])
+m_active = groups["customer_id"].nunique().unstack()
+m_retention = m_active.div(m_active[0], axis=0) * 100
+
+print(int(m_active[0].min()), int(m_active[0].max()))  # 61 144
+one_month = m_retention[1].round(1)
+print(one_month.min(), one_month.max())  # 9.3 70.6
+
+rfm["per_order"] = rfm["monetary"] / rfm["frequency"]
+per_order = rfm.groupby("segment")["per_order"].mean().round(2)
+per_order.sort_values(ascending=False)
+
+pd.crosstab(rfm["segment"], rfm["M"])
