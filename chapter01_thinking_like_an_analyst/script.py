@@ -7,7 +7,7 @@
 
 # The Analysis Workflow
 
-# Meeting the Shop: Harbor and Home
+# Meeting the Shop: Harbour and Home
 import pandas as pd
 
 customers = pd.read_csv("customers.csv")

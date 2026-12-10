@@ -71,7 +71,7 @@ for start in pd.date_range("2025-12-01", periods=4, freq="7D"):
 import pandas as pd
 import streamlit as st
 
-st.title("Harbor and Home sales")
+st.title("Harbour and Home sales")
 orders = pd.read_csv("orders_clean.csv")
 products = pd.read_csv("products.csv")
 sales = orders[orders["status"] == "completed"].merge(products, on="product_id")

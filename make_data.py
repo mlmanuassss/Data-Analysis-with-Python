@@ -1,5 +1,5 @@
-"""Build the Harbor and Home dataset used in every chapter of
-Data Analysis with Python (ML Manuals, Book 2).
+"""Build the Harbour and Home dataset used in every chapter of
+Data Analysis with Python (ML Manuals, Book 3).
 
 Run once: python make_data.py
 The fixed seed means everyone gets exactly the same files, so every

@@ -8,4 +8,4 @@ This folder has everything for Chapter 5 of *Data Analysis with Python*:
 - `script.py` -- the same code as a plain Python script, in order, no notebook needed.
 - the data files this chapter uses are right here: customers.csv, orders_clean.csv, products.csv, visits.csv
 
-Run the cells top to bottom -- the data files are already in this folder, right next to the notebook.
+Run the cells top to bottom. In Colab, the first data cell downloads this chapter's files for you; on your own computer they are already here, next to the notebook.

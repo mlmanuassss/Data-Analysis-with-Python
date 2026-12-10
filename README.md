@@ -1,6 +1,6 @@
 # Data Analysis with Python
 
-Code and data for *Data Analysis with Python*, Book 2 in the ML Manuals series.
+Code and data for *Data Analysis with Python*, Book 3 in the ML Manuals series.
 
 Every chapter has its own folder with the data it uses, a runnable notebook, and a plain Python script with the same code. Click a badge below to open that chapter straight in Google Colab — no setup, no install, nothing to download.
 
@@ -46,4 +46,4 @@ All the data used across the book comes from one script, `make_data.py`, at the 
 
 ## About the book
 
-*Data Analysis with Python* is Book 2 in the **ML Manuals** series — ebooks that teach practical, job-ready data and machine learning skills through one continuing story, Maya's work at Harbor and Home.
+*Data Analysis with Python* is Book 3 in the **ML Manuals** series — ebooks that teach practical, job-ready data and machine learning skills through one continuing story, Maya's work at Harbour and Home.
